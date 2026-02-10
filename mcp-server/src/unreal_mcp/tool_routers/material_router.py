@@ -11,7 +11,7 @@ from unreal_mcp.core import send_unreal_action, ToolInputError
 
 MATERIAL_ACTIONS_MODULE = "UnrealMCPython.material_actions"
 
-material_mcp = FastMCP(name="MaterialMCP", description="Tools for managing and editing Unreal Engine materials and material instances.")
+material_mcp = FastMCP(name="MaterialMCP", instructions="Tools for managing and editing Unreal Engine materials and material instances.")
 
 # --- Tool Endpoints for Materials (Refactored for FastMCP) ---
 

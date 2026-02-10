@@ -6,7 +6,7 @@ from typing import List
 
 EDITOR_ACTIONS_MODULE = "UnrealMCPython.editor_actions"
 
-editor_mcp = FastMCP(name="EditorMCP", description="Tools for managing and querying Unreal Engine editor functionalities.")
+editor_mcp = FastMCP(name="EditorMCP", instructions="Tools for managing and querying Unreal Engine editor functionalities.")
 
 @editor_mcp.tool(
     name="get_selected_assets",
